@@ -1,0 +1,4 @@
+event_id,host,package,version,observed_digest,approved_digest
+P01,lab-a,demo-client,1.0,hash-A,hash-A
+P02,lab-b,demo-client,1.0,hash-B,hash-A
+P03,lab-c,demo-client,1.1,hash-C,
